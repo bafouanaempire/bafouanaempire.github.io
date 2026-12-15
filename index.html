@@ -37,10 +37,11 @@ header .wrap{display:flex;align-items:center;gap:16px;padding:10px max(4vw,16px)
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Montserrat,sans-serif;font-weight:800;font-size:19px}
 .brand img{width:88px;height:40px;object-fit:contain;background:#0b1f5c;border-radius:6px}
 .brand small{display:block;font-size:12px;font-weight:600;color:var(--gold)}
-nav{display:flex;gap:4px;overflow-x:auto;flex:1 1 200px;scrollbar-width:none}
-nav a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;font-weight:600;color:#dbe3f7}
+nav{display:flex;flex-wrap:wrap;gap:2px;order:3;flex:1 1 100%;justify-content:center}
+@media(max-width:640px){nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none}}
+nav a{flex:none;text-decoration:none;padding:8px 10px;border-radius:8px;font-size:14px;font-weight:600;color:#dbe3f7}
 nav a[aria-current=page]{background:rgba(255,255,255,.14);color:#fff}
-header .gold{min-height:42px}
+header .gold{min-height:42px;margin-left:auto}
 </style>
 <header>
  <div class="wrap">
@@ -157,7 +158,7 @@ const T=[
  {n:'Joviale N\'SIKOU',r:'Secrétaire générale',img:'joviale.jpg',d:'Elle dirige la salle de BJ GAME, BJ SECRETARY et l\'accueil de BJ TRAVEL. Trésorière du groupe, elle tient toutes les caisses, centralise les comptes rendus et dépose les recettes à la banque.',m:['Gestion administrative','Coordination interne','Gestion documentaire et suivi des décisions']}
 ];
 const nav=document.getElementById('nav'),app=document.getElementById('app');
-nav.innerHTML=pages.map(p=>`<a href="#${p[0]}" data-p="${p[0]}">${p[1]}</a>`).join('');
+nav.innerHTML=pages.filter(p=>p[0]!=='commander').map(p=>`<a href="#${p[0]}" data-p="${p[0]}">${p[1]}</a>`).join('');
 
 const home=()=>`
 <section class="hero"><img src="hero.jpg" alt="Façade BAFOUANA EMPIRE avec les six enseignes"><div class="txt"><div class="wrap" style="width:100%">
