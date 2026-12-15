@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BJ SERVICES Pointe-Noire</title>
+<meta name="claude:search" content="Site internet multipage d'un groupe de services de proximité : grande distribution, salle de jeux vidéo, secrétariat et cybercafé, agence de voyage et accompagnement Campus France, livraison à la demande et restaurant. Page à propos avec l'équipe dirigeante, pages par service avec tarifs, formulaire de commande envoyé sur WhatsApp et page contact. Bleu marine et or, photos de chaque service.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08132e);--soft:light-dark(#f1f4fb,#0f1f45);--ink:light-dark(#0c1730,#eef2fb);--mute:light-dark(#4a5672,#aab6d3);--navy:#0b2a6f;--deep:#071a47;--gold:#e3a72f;--line:light-dark(#d9e0ef,#24366a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;font-weight:800;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,38px)}h3{font-size:20px}
+a{color:inherit}img{max-width:100%;display:block}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.gold{background:var(--gold);color:#1a1200}.ghost{border:2px solid currentColor;background:none;color:inherit}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;border-bottom:3px solid var(--gold)}
+header .wrap{display:flex;align-items:center;gap:16px;padding:10px max(4vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Montserrat,sans-serif;font-weight:800;font-size:19px}
+.brand img{width:88px;height:40px;object-fit:contain;background:#0b1f5c;border-radius:6px}
+.brand small{display:block;font-size:12px;font-weight:600;color:var(--gold)}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1 1 200px;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;font-weight:600;color:#dbe3f7}
+nav a[aria-current=page]{background:rgba(255,255,255,.14);color:#fff}
+header .gold{min-height:42px}
+</style>
+<header>
+ <div class="wrap">
+  <a class="brand" href="#accueil"><img src="logo.jpg" alt="Logo BAFOUANA EMPIRE"><span>BJ SERVICES<small>Bafouana Empire</small></span></a>
+  <nav id="nav" aria-label="Pages du site"></nav>
+  <a class="btn gold" href="#commander">Commander</a>
+ </div>
+</header>
+
+<main id="app"></main>
+
+<style>
+footer{background:var(--deep);color:#dbe3f7}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
+footer h3{color:#fff;font-size:17px}footer a{white-space:nowrap}footer p{margin:0 0 6px}
+footer .end{max-width:1240px;margin:28px auto 0;padding-top:16px;border-top:1px solid #24366a;font-size:14px;color:#aab6d3}
+</style>
+<footer class="band">
+ <div class="wrap">
+  <div><h3>BJ SERVICES</h3><p>Nom commercial de BAFOUANA EMPIRE, groupe de services de proximité à Pointe-Noire, République du Congo.</p></div>
+  <div><h3>Pointe-Noire (Congo)</h3><p>WhatsApp et appels : <a href="https://wa.me/242064962355">+242 06 496 23 55</a></p><p>BJ MARKET : dépôt de Fond Tié-Tié</p></div>
+  <div><h3>France — direction et BJ TRAVEL</h3><p>WhatsApp : <a href="https://wa.me/33758107043">+33 7 58 10 70 43</a></p><p>Josias BAFOUANA, fondateur</p></div>
+ </div>
+ <p class="end">© 2027 BAFOUANA EMPIRE — BJ SERVICES. Lancement officiel le 1er janvier 2027.</p>
+</footer>
+
+<style>
+.hero{position:relative;color:#fff;background:var(--deep)}
+.hero img{width:100%;height:clamp(240px,42vw,520px);object-fit:cover;opacity:.4}
+.hero .txt{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(20px,5vw,64px) max(5vw,16px);background:linear-gradient(rgba(7,26,71,.35),rgba(7,26,71,.94) 70%)}
+.hero p{font-size:clamp(16px,2vw,19px);max-width:620px;margin:0 0 18px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}
+.card{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:var(--soft);text-decoration:none;border:1px solid var(--line)}
+.card img{aspect-ratio:548/460;object-fit:cover;width:100%}
+.card .b{padding:16px 18px 18px;border-top:5px solid var(--c)}
+.card h3{color:var(--c)}.card p{margin:0;color:var(--mute)}
+.lead{font-size:18px;color:var(--mute);max-width:720px}
+.vmv{background:var(--navy);color:#fff}
+.vmv .grid div{background:rgba(255,255,255,.07);padding:22px;border-radius:14px}
+.vmv h3{color:var(--gold)}
+.vals{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}.vals span{background:var(--gold);color:#1a1200;font-weight:600;padding:6px 14px;border-radius:999px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.facts div{border-left:4px solid var(--gold);padding:6px 14px}.facts b{display:block;font-family:Montserrat,sans-serif;font-size:22px}
+.ph{color:#fff;background:var(--c)}
+.ph .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;align-items:center}
+.ph img{border-radius:16px;width:100%;aspect-ratio:16/9;object-fit:cover;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.ph img.tile{aspect-ratio:548/460}
+.ph p{font-size:18px;opacity:.95}
+.status{display:inline-block;background:rgba(0,0,0,.22);padding:5px 12px;border-radius:999px;font-weight:600;font-size:14px;margin-bottom:12px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px}
+ul.tick{padding:0;list-style:none;margin:0}ul.tick li{padding:8px 0 8px 28px;border-bottom:1px solid var(--line);position:relative}
+ul.tick li::before{content:"";position:absolute;left:4px;top:16px;width:10px;height:10px;border-radius:50%;background:var(--c,var(--gold))}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--mute)}td.p{text-align:right;font-weight:700;white-space:nowrap;font-family:Montserrat,sans-serif}
+.note{font-size:14px;color:var(--mute)}
+.cta{background:var(--soft);border-radius:14px;padding:22px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:28px}
+.cta p{margin:0;font-weight:600}
+form{display:grid;gap:16px;max-width:720px}
+label{display:grid;gap:6px;font-weight:600}
+input,select,textarea{font:inherit;font-size:16px;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:46px}
+textarea{min-height:120px}
+.wa{background:#1f9d55;color:#fff}.wa[aria-disabled=true]{opacity:.45;pointer-events:none}
+.poster{width:100%;border-radius:16px;margin:8px 0 28px;box-shadow:0 10px 30px rgba(7,26,71,.18)}
+.team{display:grid;gap:24px}
+.team article{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:24px;align-items:start;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:20px}
+.team img,.team .ini{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;border:3px solid var(--gold)}
+.team .ini{display:grid;place-items:center;background:var(--navy);color:var(--gold);font:800 52px Montserrat,sans-serif}
+.team .role{color:var(--gold);font-weight:700;margin:-4px 0 10px}.team p{margin:0 0 6px}
+@media(max-width:560px){.team article{grid-template-columns:1fr}.team img,.team .ini{max-width:220px}}
+.contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.contacts div{background:var(--soft);border-radius:14px;padding:22px;border:1px solid var(--line)}
+.contacts b{font-family:Montserrat,sans-serif;font-size:24px;display:block;margin:6px 0 14px}
+</style>
+
+<script>
+{
+const CG='242064962355',FR='33758107043';
+const B=[
+ {id:'market',n:'BJ MARKET',c:'#1f8a3b',t:'Grande distribution',s:'Produits de grande consommation en gros et au détail, au prix du marché, près de chez vous.',st:'Ouverture le 1er janvier 2027 · Fond Tié-Tié',
+  intro:'Riz, farine, huile, sucre, savon, lessive et tous les produits du quotidien. Achetez au sac ou au bidon pour votre boutique, ou au kilo et au litre pour la maison.',
+  list:['Huile en bidon de 25 L et au litre','Riz et farine au sac et au kilo','Sucre, lait, conserves, pâtes','Savon, lessive, eau de Javel, produits d\'hygiène','Prix de gros pour les boutiques et les restaurants','Paiement en espèces ou par mobile money'],
+  rows:null,pnote:'Les prix suivent le marché et sont affichés au dépôt. Demandez la liste du jour sur WhatsApp.',num:CG},
+ {id:'game',n:'BJ GAME',c:'#6b2fc4',t:'Salle de jeux',s:'Consoles PS4 et PS3, tournois chaque semaine, salle ouverte même pendant les coupures.',st:'Ouverte',
+  intro:'Jouez entre amis sur PS4 et PS3 : football, combat, action. La salle a son groupe électrogène : on joue même pendant les délestages.',
+  list:['2 consoles PS4 et 1 console PS3','Football, combat, action','Tournoi chaque samedi avec un prix au gagnant','Recharge de téléphone sur place','Salle propre et surveillée'],
+  rows:[['Match de football (environ 10-12 min)','200 F'],['1 heure sur un poste','1 000 F'],['Forfait 3 heures','2 500 F'],['Carte fidélité : 10 matchs payés, 2 offerts','2 000 F'],['Abonnement mensuel, heures creuses (avant 15 h)','10 000 F'],['Inscription au tournoi du samedi','1 000 F']],
+  pnote:'Pas d\'élèves en uniforme pendant les heures de cours.',num:CG},
+ {id:'secretary',n:'BJ SECRETARY',c:'#e06b12',t:'Secrétariat · Cybercafé',s:'Impressions, connexion internet, CV, démarches en ligne et formation informatique.',st:'Ouverture en janvier 2027',
+  intro:'Un secrétariat qui vous aide vraiment : on imprime, on tape, on scanne, et on vous accompagne pour remplir vos dossiers en ligne.',
+  list:['Photocopie, impression, scan','Connexion internet sur poste','Saisie, CV et lettres de motivation','Plastification et reliure','Photos d\'identité','Aide aux démarches en ligne','Formation informatique'],
+  rows:[['Photocopie noir et blanc A4','50 F'],['Impression noir et blanc / couleur (page)','100 F / 300 F'],['Scan et envoi par e-mail','300 F'],['Internet sur poste (30 min / 1 h)','300 F / 500 F'],['Saisie d\'une page','500 F'],['Plastification / reliure','500 F / 1 000 F'],['Photos d\'identité (planche de 4)','1 500 F'],['CV mis en page / lettre de motivation','2 500 F / 2 000 F'],['Aide à une démarche en ligne','2 000 à 5 000 F'],['Formation informatique','Sur demande']],
+  pnote:'Tarif étudiant : −20 % sur la photocopie au-delà de 50 pages.',num:CG},
+ {id:'travel',n:'BJ TRAVEL',c:'#1565d8',t:'Voyage · Campus France',s:'Accompagnement Campus France, de Pointe-Noire jusqu\'à votre arrivée en France.',st:'En activité',
+  intro:'Votre conseiller vit et étudie en France : il connaît la procédure de l\'intérieur. Orientation honnête, dossier solide, préparation à l\'entretien, puis accueil à l\'arrivée.',
+  list:['Choix des formations et création du compte Études en France','Relecture du dossier et lettre de motivation','Simulation de l\'entretien','Préparation du dossier de visa','Recherche de logement et accueil en France (pack Premium)'],
+  rows:[['Diagnostic (20 min, WhatsApp ou au bureau)','Gratuit'],['Pack Essentiel','75 000 F'],['Pack Complet','150 000 F'],['Pack Premium','250 000 F'],['Préparation d\'entretien seule (2 séances)','25 000 F']],
+  pnote:'Paiement en deux fois : 50 % à la signature, 50 % au dépôt du dossier. Aucune garantie de visa, aucun document fabriqué : les frais officiels sont payés directement par la famille.',num:FR},
+ {id:'delivery',n:'BJ DELIVERY',c:'#0f8f99',t:'Livraison à la demande',s:'Vous appelez, on achète, on livre, vous payez à la réception.',st:'Lancement prévu en mars 2027',
+  intro:'Plus besoin de vous déplacer : envoyez votre liste sur WhatsApp, nous achetons chez BJ MARKET ou dans nos boutiques partenaires et nous livrons chez vous.',
+  list:['Courses du quotidien et produits BJ MARKET','Réapprovisionnement des boutiques et restaurants','Commandes de la diaspora, payées depuis la France','Devis envoyé par écrit avant tout achat','Photo du ticket et du colis avant le départ'],
+  rows:[['Zone A — Fond Tié-Tié et quartiers voisins (moins de 2 km)','1 000 F'],['Zone B — quartiers proches (2 à 5 km)','1 500 F'],['Zone C — reste de la ville (plus de 5 km)','2 500 F'],['Charge lourde (par sac ou bidon après le premier)','+ 500 F'],['Achat hors boutique partenaire','5 % du panier, minimum 500 F'],['Commande BJ MARKET de 50 000 F ou plus','Livraison offerte'],['Camion ou remorque','Sur devis']],
+  pnote:'Offre de lancement : votre première livraison à 500 F. Acompte par mobile money demandé au-delà de 20 000 F.',num:CG},
+ {id:'restaurant',n:'BJ RESTAURANT',c:'#c8202b',t:'Restauration',s:'Une cuisine maison préparée sur place, à Pointe-Noire.',st:'En activité',
+  intro:'Le restaurant de BJ SERVICES vous accueille pour vos repas sur place ou à emporter.',
+  list:['Repas sur place','Plats à emporter','Commandes pour vos événements'],
+  rows:null,pnote:'Menu et prix du jour sur WhatsApp.',num:CG}
+];
+const wa=(num,txt)=>'https://wa.me/'+num+'?text='+encodeURIComponent(txt);
+const pages=[['accueil','Accueil'],['apropos','À propos de nous'],...B.map(b=>[b.id,b.n]),['commander','Commander'],['contact','Contact']];
+const T=[
+ {n:'Josias BAFOUANA',r:'Président-directeur général (PDG)',img:'josias.jpg',d:'Fondateur de BAFOUANA EMPIRE. Originaire du Congo et installé en France, il est étudiant en Mastère Qualité, Sécurité, Environnement et assistant qualité en alternance dans l\'industrie. Coach en développement personnel, il accompagne depuis plusieurs années des étudiants africains dans leurs démarches Campus France et préside l\'association des étudiants congolais de Lille. Il fixe la stratégie du groupe, ses prix et ses règles de gestion, et suit personnellement les dossiers de BJ TRAVEL.'},
+ {n:'Rocyl AMBOKA',r:'Directeur général',img:'rocyl.jpg',d:'Il dirige les opérations à Pointe-Noire. Il gère BJ MARKET au quotidien (achats, stock, ventes, équipe du dépôt) et organise les livraisons de BJ DELIVERY. Chaque soir, il rend compte de l\'activité à la secrétaire générale et au PDG.',m:['Management opérationnel','Supervision des branches','Performances commerciales et financières']},
+ {n:'Joviale N\'SIKOU',r:'Secrétaire générale',img:'joviale.jpg',d:'Elle dirige la salle de BJ GAME, BJ SECRETARY et l\'accueil de BJ TRAVEL. Trésorière du groupe, elle tient toutes les caisses, centralise les comptes rendus et dépose les recettes à la banque.',m:['Gestion administrative','Coordination interne','Gestion documentaire et suivi des décisions']}
+];
+const nav=document.getElementById('nav'),app=document.getElementById('app');
+nav.innerHTML=pages.map(p=>`<a href="#${p[0]}" data-p="${p[0]}">${p[1]}</a>`).join('');
+
+const home=()=>`
+<section class="hero"><img src="hero.jpg" alt="Façade BJ SERVICES avec les six enseignes"><div class="txt"><div class="wrap" style="width:100%">
+ <h1>Tous vos services de proximité à Pointe-Noire</h1>
+ <p>Grande distribution, jeux, secrétariat, voyages, livraison et restaurant : six services, une seule équipe. Lancement officiel le 1er janvier 2027.</p>
+ <div class="row"><a class="btn gold" href="#commander">Passer une commande</a><a class="btn ghost" href="${wa(CG,'Bonjour BJ SERVICES, je voudrais des informations.')}">Nous écrire sur WhatsApp</a></div>
+</div></div></section>
+<section class="band"><div class="wrap">
+ <h2>Nos six services</h2><p class="lead">Choisissez un service pour voir ce que nous proposons et nos tarifs.</p>
+ <div class="grid">${B.map(b=>`<a class="card" href="#${b.id}" style="--c:${b.c}"><img src="${b.id}.jpg" alt="${b.n}"><div class="b"><h3>${b.n}</h3><p><b>${b.t}.</b> ${b.s}</p></div></a>`).join('')}</div>
+</div></section>
+<section class="band vmv"><div class="wrap">
+ <div class="grid">
+  <div><h3>Notre vision</h3><p>Construire pas à pas un groupe de services de proximité à Pointe-Noire, autour d'une grande distribution, qui deviendra l'équivalent local d'une grande enseigne.</p></div>
+  <div><h3>Notre mission</h3><p>Offrir des services de qualité, accessibles et fiables, qui répondent aux besoins quotidiens des familles et des entreprises.</p></div>
+  <div><h3>Nos valeurs</h3><div class="vals"><span>Qualité</span><span>Proximité</span><span>Fiabilité</span><span>Innovation</span></div></div>
+ </div>
+</div></section>
+<section class="band"><div class="wrap facts">
+ <div><b>1er janvier 2027</b>Lancement officiel</div>
+ <div><b>6 services</b>Un seul numéro WhatsApp</div>
+ <div><b>Pointe-Noire</b>République du Congo</div>
+ <div><b>Paiement</b>Espèces ou mobile money</div>
+</div></section>`;
+
+const branch=b=>`
+<section class="band ph" style="--c:${b.c};background:linear-gradient(100deg,${b.c}F2 0%,${b.c}CC 45%,${b.c}80 100%),url(${b.id}_bg.jpg) center/cover"><div class="wrap">
+ <div><span class="status">${b.st}</span><h1>${b.n}</h1><p>${b.intro}</p>
+ <a class="btn gold" href="#commander" data-s="${b.id}">Commander ou réserver</a></div>
+ <img class="tile" src="${b.id}.jpg" alt="${b.n} : ${b.t}">
+</div></section>
+<section class="band" style="--c:${b.c}"><div class="wrap two">
+ <div><h2>Ce que nous proposons</h2><ul class="tick">${b.list.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+ <div><h2>${b.rows?'Nos tarifs':'Prix'}</h2>${b.rows?`<table><thead><tr><th>Service</th><th style="text-align:right">Prix (FCFA)</th></tr></thead><tbody>${b.rows.map(r=>`<tr><td>${r[0]}</td><td class="p">${r[1]}</td></tr>`).join('')}</tbody></table>`:''}<p class="note">${b.pnote}</p></div>
+</div>
+<div class="wrap"><div class="cta"><p>Une question sur ${b.n} ?</p><a class="btn wa" href="${wa(b.num,'Bonjour '+b.n+', je voudrais des informations.')}">Écrire sur WhatsApp</a></div></div>
+</section>`;
+
+const about=()=>`
+<section class="band ph" style="--c:var(--navy);background:linear-gradient(rgba(11,42,111,.66),rgba(7,26,71,.85)),url(ville.jpg) center 30%/cover">
+<div class="wrap">
+ <div><span class="status">À propos de nous</span><h1>BAFOUANA EMPIRE, un groupe né à Pointe-Noire</h1><p>BAFOUANA EMPIRE est une entreprise congolaise qui exerce sous le nom commercial BJ SERVICES. Elle réunit six services de proximité : grande distribution, salle de jeux, secrétariat et cybercafé, voyages et Campus France, livraison et restauration. Elle démarre officiellement le 1er janvier 2027, sans crédit, avec l'épargne de son fondateur.</p></div>
+ <img src="logo.jpg" alt="Logo BAFOUANA EMPIRE" style="object-fit:contain;background:#0b1f5c">
+</div></section>
+<section class="band"><div class="wrap">
+ <h2>Notre histoire</h2>
+ <p class="lead">Le projet est parti d'une idée simple : offrir aux familles de Pointe-Noire, près de chez elles, les services dont elles ont besoin chaque jour, à des prix justes. La salle de jeux BJ GAME a ouvert la première, fin 2026. Le dépôt BJ MARKET, à Fond Tié-Tié, ouvre le 1er janvier 2027, puis les autres services suivent pas à pas.</p>
+ <h2 style="margin-top:40px">Le mot du fondateur</h2>
+ <img class="poster" src="affiche_fondateur.jpg" alt="Affiche : Josias BAFOUANA, fondateur et dirigeant, sa vision entrepreneuriale et les six branches de BJ SERVICES">
+ <h2 style="margin-top:48px">Notre équipe dirigeante</h2>
+ <img class="poster" src="affiche_equipe.jpg" alt="Affiche : l'équipe dirigeante de BAFOUANA EMPIRE, Josias BAFOUANA, Joviale et Rocyl AMBOKA, avec leurs responsabilités">
+ <div class="team">${T.map(m=>`<article>${m.img?`<img src="${m.img}" alt="${m.n}">`:`<div class="ini">${m.n.split(' ').map(w=>w[0]).join('')}</div>`}<div><h3>${m.n}</h3><p class="role">${m.r}</p><p>${m.d}</p>${m.m?`<ul class="tick">${m.m.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</div></article>`).join('')}</div>
+</div></section>
+<section class="band vmv"><div class="wrap grid">
+ <div><h3>Notre vision</h3><p>Construire pas à pas un groupe de services de proximité à Pointe-Noire, autour d'une grande distribution, qui deviendra l'équivalent local d'une grande enseigne.</p></div>
+ <div><h3>Notre mission</h3><p>Offrir des services de qualité, accessibles et fiables, qui répondent aux besoins quotidiens des familles et des entreprises.</p></div>
+ <div><h3>Nos valeurs</h3><div class="vals"><span>Qualité</span><span>Proximité</span><span>Fiabilité</span><span>Innovation</span></div></div>
+</div></section>`;
+
+const order=()=>`
+<section class="band"><div class="wrap">
+ <h1>Commander ou réserver</h1><p class="lead">Remplissez le formulaire : votre demande s'ouvre dans WhatsApp, prête à être envoyée. Nous vous répondons avec un devis avant tout achat.</p>
+ <form id="f">
+  <label>Service<select id="svc">${B.map(b=>`<option value="${b.id}">${b.n} — ${b.t}</option>`).join('')}</select></label>
+  <label>Votre nom<input id="nom" autocomplete="name" required></label>
+  <label>Votre téléphone<input id="tel" type="tel" autocomplete="tel" required></label>
+  <label>Quartier et repère (pour une livraison)<input id="adr" placeholder="Ex. Fond Tié-Tié, près de l'école"></label>
+  <label>Votre demande<textarea id="msg" required placeholder="Ex. 1 sac de riz 25 kg, 2 L d'huile, 1 savon"></textarea></label>
+  <label>Date souhaitée<input id="date" type="date"></label>
+  <a id="send" class="btn wa" aria-disabled="true" href="#commander">Envoyer ma demande sur WhatsApp</a>
+  <p class="note" id="hint">Remplissez votre nom, votre téléphone et votre demande pour activer l'envoi. Si WhatsApp ne s'ouvre pas, écrivez-nous au +242 06 496 23 55.</p>
+ </form>
+</div></section>`;
+
+const contact=()=>`
+<section class="band"><div class="wrap">
+ <h1>Nous contacter</h1><p class="lead">Écrivez-nous sur WhatsApp ou appelez-nous. Nous répondons du lundi au samedi.</p>
+ <div class="contacts">
+  <div><h3>Pointe-Noire, Congo</h3>BJ MARKET, BJ GAME, BJ SECRETARY, BJ DELIVERY, BJ RESTAURANT<b>+242 06 496 23 55</b><a class="btn wa" href="${wa(CG,'Bonjour BJ SERVICES, je voudrais des informations.')}">WhatsApp Congo</a></div>
+  <div><h3>France</h3>BJ TRAVEL (Campus France) et direction<b>+33 7 58 10 70 43</b><a class="btn wa" href="${wa(FR,'Bonjour BJ TRAVEL, je voudrais des informations sur Campus France.')}">WhatsApp France</a></div>
+ </div>
+ <h2 style="margin-top:40px">Où nous trouver</h2>
+ <ul class="tick"><li><b>BJ MARKET :</b> dépôt de Fond Tié-Tié, Pointe-Noire</li><li><b>Salle BJ GAME, BJ SECRETARY, BJ TRAVEL :</b> Pointe-Noire, adresse exacte sur WhatsApp</li><li><b>BJ RESTAURANT :</b> Pointe-Noire, adresse exacte sur WhatsApp</li></ul>
+</div></section>`;
+
+let pre='';
+function bindForm(){
+ const f=document.getElementById('f');if(!f)return;
+ const $=id=>document.getElementById(id),send=$('send');
+ if(pre)$('svc').value=pre;
+ const upd=()=>{
+  const b=B.find(x=>x.id===$('svc').value);
+  const ok=$('nom').value.trim()&&$('tel').value.trim()&&$('msg').value.trim();
+  const txt=`Bonjour ${b.n},\nNom : ${$('nom').value.trim()}\nTéléphone : ${$('tel').value.trim()}\nQuartier : ${$('adr').value.trim()||'—'}\nDate souhaitée : ${$('date').value||'—'}\nDemande : ${$('msg').value.trim()}`;
+  send.href=ok?wa(b.num,txt):'#commander';send.setAttribute('aria-disabled',ok?'false':'true');
+ };
+ f.addEventListener('input',upd);f.addEventListener('submit',e=>e.preventDefault());upd();
+}
+function show(){
+ const h=(location.hash||'#accueil').slice(1);
+ const b=B.find(x=>x.id===h);
+ app.innerHTML=b?branch(b):h==='commander'?order():h==='contact'?contact():h==='apropos'?about():home();
+ for(const a of nav.querySelectorAll('a'))a.toggleAttribute('aria-current',a.dataset.p===(b?b.id:['commander','contact','apropos'].includes(h)?h:'accueil')),a.getAttribute('aria-current')!==null&&a.setAttribute('aria-current','page');
+ bindForm();pre='';window.scrollTo(0,0);
+}
+app.addEventListener('click',e=>{const a=e.target.closest('[data-s]');if(a)pre=a.dataset.s;});
+addEventListener('hashchange',show);show();
+}
+</script>
+</body>
+</html>
