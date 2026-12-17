@@ -78,7 +78,9 @@ footer .end{max-width:1240px;margin:28px auto 0;padding-top:16px;border-top:1px 
 .hero .row{display:flex;gap:12px;flex-wrap:wrap}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}
 .card{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:var(--soft);text-decoration:none;border:1px solid var(--line)}
-.card img{aspect-ratio:548/460;object-fit:cover;width:100%}
+.card{position:relative}.card img{aspect-ratio:548/460;object-fit:cover;width:100%}
+.card img.lg{position:absolute;top:12px;left:12px;width:86px;height:86px;aspect-ratio:auto;object-fit:contain;background:#fff;border-radius:12px;padding:6px;box-shadow:0 6px 16px rgba(0,0,0,.3)}
+.ph img.blogo{width:150px;height:auto;aspect-ratio:auto;object-fit:contain;background:#fff;border-radius:14px;padding:10px;margin-bottom:14px;box-shadow:0 10px 24px rgba(0,0,0,.3)}
 .card .b{padding:16px 18px 18px;border-top:5px solid var(--c)}
 .card h3{color:var(--c)}.card p{margin:0;color:var(--mute)}
 .lead{font-size:18px;color:var(--mute);max-width:720px}
@@ -170,7 +172,7 @@ const home=()=>`
 </div><img class="logo" src="logo_1.jpg" alt="Logo BAFOUANA EMPIRE, groupe de service"></div></section>
 <section class="band"><div class="wrap">
  <h2>Nos six services</h2><p class="lead">Choisissez un service pour voir ce que nous proposons et nos tarifs.</p>
- <div class="grid">${B.map(b=>`<a class="card" href="#${b.id}" style="--c:${b.c}"><img src="${b.id}.jpg" alt="${b.n}"><div class="b"><h3>${b.n}</h3><p><b>${b.t}.</b> ${b.s}</p></div></a>`).join('')}</div>
+ <div class="grid">${B.map(b=>`<a class="card" href="#${b.id}" style="--c:${b.c}"><img src="${b.id}.jpg" alt="${b.n}"><img class="lg" src="logo_${b.id}.png" alt="Logo ${b.n}"><div class="b"><h3>${b.n}</h3><p><b>${b.t}.</b> ${b.s}</p></div></a>`).join('')}</div>
 </div></section>
 <section class="band vmv"><div class="wrap">
  <div class="grid">
@@ -188,7 +190,7 @@ const home=()=>`
 
 const branch=b=>`
 <section class="band ph" style="--c:${b.c};background:linear-gradient(100deg,${b.c}F2 0%,${b.c}CC 45%,${b.c}80 100%),url(${b.id}_bg.jpg) center/cover"><div class="wrap">
- <div><span class="status">${b.st}</span><h1>${b.n}</h1><p>${b.intro}</p>
+ <div><img class="blogo" src="logo_${b.id}.png" alt="Logo ${b.n}"><br><span class="status">${b.st}</span><h1>${b.n}</h1><p>${b.intro}</p>
  <a class="btn gold" href="#commander" data-s="${b.id}">Commander ou réserver</a></div>
  <img class="tile" src="${b.id}.jpg" alt="${b.n} : ${b.t}">
 </div></section>
