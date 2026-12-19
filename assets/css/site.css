@@ -403,3 +403,4 @@ p,.lead,.pillars span,.feat p,.news p,.team p,details p,.legal p,.legal li,.tick
 .pcard.rayon .b{padding:18px}
 .pcard:not(:has(.img)){border-top:3px solid var(--c)}
 .line img{object-fit:contain;background:#fff}
+.bhero .bg{object-position:center bottom}
