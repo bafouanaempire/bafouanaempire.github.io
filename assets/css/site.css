@@ -351,3 +351,16 @@ details p{color:var(--muted)}
 .mainnav>a,.mainnav>.dd>button{white-space:nowrap}
 @media (max-width:1400px){.hdr .brand-sub{display:none}.mainnav{margin-left:var(--s3)}}
 @media (max-width:1180px) and (min-width:1041px){.mainnav>a,.mainnav>.dd>button{padding:10px 8px;font-size:14px}}
+
+/* Roll-up page Nos activités */
+.rollup{grid-template-columns:1.15fr .85fr}
+.blist{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:10px}
+.blist a{display:flex;align-items:center;gap:14px;padding:12px 14px;border:1px solid var(--line);border-left:4px solid var(--c);border-radius:12px;text-decoration:none;color:var(--muted);font-size:14px;background:#fff;transition:box-shadow .2s,transform .2s}
+.blist a:hover{box-shadow:var(--shadow);transform:translateX(3px)}
+.blist img{width:44px;height:44px;object-fit:contain;border-radius:8px;flex:none}
+.blist span{flex:1;line-height:1.35}.blist b{display:block;color:var(--c);font:600 15px/1.3 var(--f-head)}
+.blist svg{width:18px;height:18px;color:var(--c);flex:none}
+.rollup-fig{margin:0;justify-self:center;max-width:380px;width:100%}
+.rollup-fig img{width:100%;height:auto;border-radius:var(--r-lg);box-shadow:var(--shadow-h)}
+.rollup-fig figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
+@media (max-width:880px){.rollup{grid-template-columns:1fr}.rollup-fig{max-width:320px}}
