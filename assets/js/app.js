@@ -157,7 +157,13 @@ R.groupe=()=>`${phead(t(S.group),LANG==='en'?'BAFOUANA EMPIRE is a Congolese com
 <section class="section soft"><div class="wrap"><h2>${LANG==='en'?'Leadership team':'Équipe dirigeante'}</h2><div class="team" style="margin-top:32px">${D.team.map(m=>`<article class="rv"><img src="${IMG}${m.img}" alt="${m.n}" loading="lazy" width="600" height="600"><div class="b"><h3>${m.n}</h3><p class="role">${t(m.r)}</p><p>${t(m.d)}</p></div></article>`).join('')}</div></div></section>`;
 
 R.activites=()=>`${phead(t(S.acts),LANG==='en'?'Six businesses, one group. Choose a business to see its services, prices and how to order or book.':'Six activités, un seul groupe. Choisissez une activité pour voir ses services, ses tarifs et comment commander ou réserver.')}
-<section class="section"><div class="wrap"><div class="grid g3">${D.branches.map(bcard).join('')}</div></div></section>`;
+<section class="section"><div class="wrap split rollup">
+ <div class="rv"><span class="eyebrow">${LANG==='en'?'At a glance':'En un coup d’œil'}</span><h2>${LANG==='en'?'Six businesses at your service':'Nos 6 branches à votre service'}</h2>
+  <p class="lead">${LANG==='en'?'Whether you come for your groceries, a game, a print job, a study project abroad, a delivery or a meal, you deal with the same group and the same standards.':'Que vous veniez pour vos courses, une partie de jeu, une impression, un projet d’études à l’étranger, une livraison ou un repas, vous êtes reçu par le même groupe, avec les mêmes exigences.'}</p>
+  <ul class="blist">${D.branches.map(b=>`<li style="--c:${b.c}"><a href="${b.id}.html"><img src="${IMG}logo-${b.id}.jpg" alt="" width="44" height="44" loading="lazy"><span><b>${b.n}</b>${t(b.tag)}</span>${I('arrow')}</a></li>`).join('')}</ul></div>
+ <figure class="rollup-fig rv"><img src="${IMG}rollup-accueil.jpg" alt="${LANG==='en'?'BAFOUANA EMPIRE roll-up banner presenting the six businesses':'Roll-up BAFOUANA EMPIRE présentant les six branches'}" width="640" height="1504" loading="lazy"><figcaption>${LANG==='en'?'Our reception roll-up banner — illustration':'Notre roll-up d’accueil — illustration'}</figcaption></figure>
+</div></section>
+<section class="section soft"><div class="wrap"><div class="grid g3">${D.branches.map(bcard).join('')}</div></div></section>`;
 
 function branchPage(id){const b=br(id);
  const tbl=b.rows?`<div class="panel"><h2 style="font-size:24px">${t(S.tarifs)}</h2><table class="tarifs"><thead><tr><th>${t(S.service)}</th><th>${t(S.price)}</th></tr></thead><tbody>${b.rows.map(r=>`<tr><td>${t(r[0])}</td><td>${money(r[1])}</td></tr>`).join('')}</tbody></table>${b.note?`<p style="margin:16px 0 0;font-size:14px;color:var(--muted)">${t(b.note)}</p>`:''}</div>`:'';
