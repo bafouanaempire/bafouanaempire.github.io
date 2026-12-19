@@ -396,3 +396,10 @@ p,.lead,.pillars span,.feat p,.news p,.team p,details p,.legal p,.legal li,.tick
 .bhero .wrap>div{max-width:640px}
 .bhero h1,.bhero p{text-shadow:0 2px 16px rgba(0,0,0,.45)}
 @media (max-width:880px){.bhero::after{background:linear-gradient(0deg,rgba(5,10,25,.88) 0%,rgba(5,10,25,.6) 55%,rgba(5,10,25,.25) 100%)}.bhero .wrap{align-items:end}}
+
+/* Sans visuels IA : cartes produits sans photo */
+.pcard .img.logo{aspect-ratio:5/2}
+.pcard.rayon{border-left:4px solid var(--c)}
+.pcard.rayon .b{padding:18px}
+.pcard:not(:has(.img)){border-top:3px solid var(--c)}
+.line img{object-fit:contain;background:#fff}
