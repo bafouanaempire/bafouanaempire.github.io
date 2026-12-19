@@ -377,3 +377,6 @@ details p{color:var(--muted)}
 p,.lead,.pillars span,.feat p,.news p,.team p,details p,.legal p,.legal li,.tick li,.ccard div,.notice div,.blist span{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 .center .lead{text-align:justify;text-align-last:center}
 .hero p,.hero-bg p{text-align:justify}
+
+/* Justifié sans coupure des mots */
+p,.lead,.pillars span,.feat p,.news p,.team p,details p,.legal p,.legal li,.tick li,.ccard div,.notice div,.blist span{hyphens:manual!important;-webkit-hyphens:manual!important;text-justify:inter-word;overflow-wrap:normal;word-break:normal}
