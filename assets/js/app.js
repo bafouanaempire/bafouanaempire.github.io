@@ -189,7 +189,7 @@ function branchPage(id){const b=br(id);
    <div class="two">${field('name',t(S.name),'text',{value:profile().name})}${field('tel',t(S.tel),'tel',{value:profile().tel,attrs:'inputmode="tel"'})}</div>
    <button class="btn btn-primary" type="submit">${I('wa')}${t(S.send)}</button></form></div></section>`;
 
- return `<section class="bhero" style="--c:${b.hex}"><img class="bg" src="${IMG}${id}.jpg" alt="" aria-hidden="true"><div class="wrap"><div>
+ return `<section class="bhero" style="--c:${b.hex}"><img class="bg" src="${IMG}${id}-hero.jpg" alt="" aria-hidden="true"><div class="wrap"><div>
   <img class="blogo" src="${IMG}logo-${id}.jpg" alt="Logo ${b.n}" width="120" height="120"><br><span class="pill">${t(b.status)}</span><h1>${b.n}</h1><p>${t(b.intro)}</p>
   <div class="ctas"><a class="btn btn-light" href="${b.cta}">${t(b.ctaL)}</a><a class="btn btn-outline-light" href="${wa(b.wa,(LANG==='en'?'Hello '+b.n+', ':'Bonjour '+b.n+', ')+(LANG==='en'?'I would like some information.':'je voudrais des informations.'))}" target="_blank" rel="noopener">${I('wa')}WhatsApp</a></div></div>
   <img class="shot" src="${IMG}${id}.jpg" alt="${t(S.illus)} ${b.n}" width="900" height="560"></div></section>
