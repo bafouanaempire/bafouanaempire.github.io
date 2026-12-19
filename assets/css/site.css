@@ -364,3 +364,16 @@ details p{color:var(--muted)}
 .rollup-fig img{width:100%;height:auto;border-radius:var(--r-lg);box-shadow:var(--shadow-h)}
 .rollup-fig figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
 @media (max-width:880px){.rollup{grid-template-columns:1fr}.rollup-fig{max-width:320px}}
+
+/* Logo : BJ MULTI SERVICES sous BAFOUANA EMPIRE */
+.brand:has(.brand-lp){flex-direction:column;align-items:center;gap:1px}
+.brand img.brand-lp{height:46px}
+.hdr .brand-sub,.brand-sub{display:block!important;border:0;padding:0;font:700 10px/1 var(--f-body);letter-spacing:.16em;color:var(--gold)}
+.ftr .brand img.brand-lp{height:64px}
+.ftr .brand-sub{margin-top:6px}
+@media (max-width:560px){.brand img.brand-lp{height:38px}.brand-sub{font-size:9px;letter-spacing:.12em}}
+
+/* Textes justifiés */
+p,.lead,.pillars span,.feat p,.news p,.team p,details p,.legal p,.legal li,.tick li,.ccard div,.notice div,.blist span{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.center .lead{text-align:justify;text-align-last:center}
+.hero p,.hero-bg p{text-align:justify}
