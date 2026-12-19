@@ -386,3 +386,13 @@ p,.lead,.pillars span,.feat p,.news p,.team p,details p,.legal p,.legal li,.tick
 .bcard .media img.lg{display:none}
 .bcard .body{padding-top:22px}
 .bcard .media{aspect-ratio:16/9}
+
+/* Bannières des branches : photo en plein fond, sans voile de couleur */
+.bhero{background:#0b0f1a}
+.bhero .bg{opacity:1;object-position:center top}
+.bhero::after{background:linear-gradient(90deg,rgba(5,10,25,.78) 0%,rgba(5,10,25,.55) 38%,rgba(5,10,25,.12) 72%,rgba(5,10,25,0) 100%)}
+.bhero .shot{display:none}
+.bhero .wrap{grid-template-columns:1fr;min-height:clamp(440px,72vh,700px);align-items:center}
+.bhero .wrap>div{max-width:640px}
+.bhero h1,.bhero p{text-shadow:0 2px 16px rgba(0,0,0,.45)}
+@media (max-width:880px){.bhero::after{background:linear-gradient(0deg,rgba(5,10,25,.88) 0%,rgba(5,10,25,.6) 55%,rgba(5,10,25,.25) 100%)}.bhero .wrap{align-items:end}}
